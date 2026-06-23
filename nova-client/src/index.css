@@ -1,0 +1,26 @@
+@font-face {
+  font-family: "Montserrat";
+  src: local("Montserrat"), url(./fonts/Montserrat.ttf) format("woff");
+}
+
+body {
+  font-family: "Montserrat" !important;
+  background-color: #f0f3f7;
+}
+
+hr.red {
+  margin-bottom: 20px !important;
+}
+
+main strong {
+  font-weight: bold !important;
+}
+
+.img-logo-cecyte {
+  float: left;
+  width: 125px;
+  margin: 16px 24px 16px 0;
+}
+.ant-menu-submenu-title > span{
+  font-weight:bold;
+}
